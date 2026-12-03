@@ -1,6 +1,10 @@
 {
  "items": [
   {
+   "date": "2026-12-03",
+   "text": "World Bank prices to 2026-11"
+  },
+  {
    "date": "2026-11-19",
    "text": "StatsBank tables updated: ppi"
   },
@@ -43,10 +47,6 @@
   {
    "date": "2026-10-12",
    "text": "A second forecast that adds the cedi, scored beside the first"
-  },
-  {
-   "date": "2026-10-09",
-   "text": "World diesel prices; 2022 broken down by CPI group; a new regional check"
   }
  ]
 }

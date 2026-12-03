@@ -724,7 +724,7 @@ gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-03,208.9,ok,
 gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-04,210.3,ok,
 gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-05,211.4,ok,
 gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-06,207.7,ok,
-gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-07,218.5,ok,
+gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-07,,held,regional_nonfood
 gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-08,209.4,ok,
 gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-09,209.8,ok,
 gss.cpi,Consumer Price Index,Oti,Non-food,All sources,2025-10,206.4,ok,
@@ -1688,7 +1688,7 @@ gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-03,,held,mom_
 gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-04,,held,mom_band;mom_consistency
 gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-05,,held,mom_band;mom_consistency
 gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-06,,held,mom_band;mom_consistency
-gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-07,,held,mom_band;mom_consistency
+gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-07,,held,mom_band;mom_consistency;regional_nonfood
 gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-08,,held,mom_band;mom_consistency
 gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-09,,held,mom_band;mom_consistency
 gss.cpi,Month-on-month inflation (%),Oti,Non-food,All sources,2025-10,,held,mom_band;mom_consistency
@@ -2522,7 +2522,7 @@ gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-03,,held,yoy_co
 gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-04,,held,yoy_consistency
 gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-05,,held,yoy_consistency
 gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-06,,held,yoy_consistency
-gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-07,,held,yoy_consistency
+gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-07,,held,regional_nonfood;yoy_consistency
 gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-08,,held,yoy_consistency
 gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-09,,held,yoy_consistency
 gss.cpi,Year-on-year inflation (%),Oti,Non-food,All sources,2025-10,,held,yoy_consistency

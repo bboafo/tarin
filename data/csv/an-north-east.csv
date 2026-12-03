@@ -49,6 +49,7 @@ gss.cpi.annex,Consumer Price Index,North East,"Alcoholic beverages, tobacco and 
 gss.cpi.annex,Consumer Price Index,North East,"Alcoholic beverages, tobacco and narcotics",All sources,2026-08,343.3458,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Alcoholic beverages, tobacco and narcotics",All sources,2026-09,343.6211,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Alcoholic beverages, tobacco and narcotics",All sources,2026-10,332.9061,ok,
+gss.cpi.annex,Consumer Price Index,North East,"Alcoholic beverages, tobacco and narcotics",All sources,2026-11,340.6452,ok,
 gss.cpi.annex,Consumer Price Index,North East,All products,All sources,2022-01,110.2723,ok,
 gss.cpi.annex,Consumer Price Index,North East,All products,All sources,2022-02,111.5997,ok,
 gss.cpi.annex,Consumer Price Index,North East,All products,All sources,2022-03,114.0718,ok,
@@ -107,6 +108,7 @@ gss.cpi.annex,Consumer Price Index,North East,All products,All sources,2026-07,2
 gss.cpi.annex,Consumer Price Index,North East,All products,All sources,2026-08,288.2598,ok,
 gss.cpi.annex,Consumer Price Index,North East,All products,All sources,2026-09,300.2714,ok,
 gss.cpi.annex,Consumer Price Index,North East,All products,All sources,2026-10,301.2394,ok,
+gss.cpi.annex,Consumer Price Index,North East,All products,All sources,2026-11,303.2317,ok,
 gss.cpi.annex,Consumer Price Index,North East,Clothing and footwear,All sources,2022-09,171.9729,ok,
 gss.cpi.annex,Consumer Price Index,North East,Clothing and footwear,All sources,2022-10,174.0325,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,Clothing and footwear,All sources,2022-11,197.7818,warn,annex3_vs_annex4
@@ -157,6 +159,7 @@ gss.cpi.annex,Consumer Price Index,North East,Clothing and footwear,All sources,
 gss.cpi.annex,Consumer Price Index,North East,Clothing and footwear,All sources,2026-08,282.8348,ok,
 gss.cpi.annex,Consumer Price Index,North East,Clothing and footwear,All sources,2026-09,281.4829,ok,
 gss.cpi.annex,Consumer Price Index,North East,Clothing and footwear,All sources,2026-10,281.4174,ok,
+gss.cpi.annex,Consumer Price Index,North East,Clothing and footwear,All sources,2026-11,281.9924,ok,
 gss.cpi.annex,Consumer Price Index,North East,Education services,All sources,2022-09,96.3104,ok,
 gss.cpi.annex,Consumer Price Index,North East,Education services,All sources,2022-10,96.3104,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,Education services,All sources,2022-11,100.0235,warn,annex3_vs_annex4
@@ -207,6 +210,7 @@ gss.cpi.annex,Consumer Price Index,North East,Education services,All sources,202
 gss.cpi.annex,Consumer Price Index,North East,Education services,All sources,2026-08,144.626,ok,
 gss.cpi.annex,Consumer Price Index,North East,Education services,All sources,2026-09,144.626,ok,
 gss.cpi.annex,Consumer Price Index,North East,Education services,All sources,2026-10,144.6578,ok,
+gss.cpi.annex,Consumer Price Index,North East,Education services,All sources,2026-11,144.6578,ok,
 gss.cpi.annex,Consumer Price Index,North East,Food and non-alcoholic beverages,All sources,2022-09,137.7895,ok,
 gss.cpi.annex,Consumer Price Index,North East,Food and non-alcoholic beverages,All sources,2022-10,144.1263,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,Food and non-alcoholic beverages,All sources,2022-11,163.062,warn,annex3_vs_annex4
@@ -257,6 +261,7 @@ gss.cpi.annex,Consumer Price Index,North East,Food and non-alcoholic beverages,A
 gss.cpi.annex,Consumer Price Index,North East,Food and non-alcoholic beverages,All sources,2026-08,364.23,ok,
 gss.cpi.annex,Consumer Price Index,North East,Food and non-alcoholic beverages,All sources,2026-09,393.7488,ok,
 gss.cpi.annex,Consumer Price Index,North East,Food and non-alcoholic beverages,All sources,2026-10,398.1129,ok,
+gss.cpi.annex,Consumer Price Index,North East,Food and non-alcoholic beverages,All sources,2026-11,396.6865,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Furnishings, household equipment and routine household maintenance",All sources,2022-09,134.7308,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Furnishings, household equipment and routine household maintenance",All sources,2022-10,138.7121,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,"Furnishings, household equipment and routine household maintenance",All sources,2022-11,155.9516,warn,annex3_vs_annex4
@@ -307,6 +312,7 @@ gss.cpi.annex,Consumer Price Index,North East,"Furnishings, household equipment 
 gss.cpi.annex,Consumer Price Index,North East,"Furnishings, household equipment and routine household maintenance",All sources,2026-08,226.4406,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Furnishings, household equipment and routine household maintenance",All sources,2026-09,228.0263,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Furnishings, household equipment and routine household maintenance",All sources,2026-10,228.4544,ok,
+gss.cpi.annex,Consumer Price Index,North East,"Furnishings, household equipment and routine household maintenance",All sources,2026-11,228.9314,ok,
 gss.cpi.annex,Consumer Price Index,North East,Health,All sources,2022-09,115.3586,ok,
 gss.cpi.annex,Consumer Price Index,North East,Health,All sources,2022-10,120.3079,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,Health,All sources,2022-11,132.8799,warn,annex3_vs_annex4
@@ -357,6 +363,7 @@ gss.cpi.annex,Consumer Price Index,North East,Health,All sources,2026-07,202.099
 gss.cpi.annex,Consumer Price Index,North East,Health,All sources,2026-08,195.8475,ok,
 gss.cpi.annex,Consumer Price Index,North East,Health,All sources,2026-09,195.9253,ok,
 gss.cpi.annex,Consumer Price Index,North East,Health,All sources,2026-10,195.3459,ok,
+gss.cpi.annex,Consumer Price Index,North East,Health,All sources,2026-11,197.3363,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Housing, water, electricity, gas and other fuels",All sources,2022-09,122.7757,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Housing, water, electricity, gas and other fuels",All sources,2022-10,133.8164,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,"Housing, water, electricity, gas and other fuels",All sources,2022-11,152.6955,warn,annex3_vs_annex4
@@ -407,6 +414,7 @@ gss.cpi.annex,Consumer Price Index,North East,"Housing, water, electricity, gas 
 gss.cpi.annex,Consumer Price Index,North East,"Housing, water, electricity, gas and other fuels",All sources,2026-08,246.4928,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Housing, water, electricity, gas and other fuels",All sources,2026-09,279.5884,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Housing, water, electricity, gas and other fuels",All sources,2026-10,277.5241,ok,
+gss.cpi.annex,Consumer Price Index,North East,"Housing, water, electricity, gas and other fuels",All sources,2026-11,285.8215,ok,
 gss.cpi.annex,Consumer Price Index,North East,Information and communication,All sources,2022-09,129.7178,ok,
 gss.cpi.annex,Consumer Price Index,North East,Information and communication,All sources,2022-10,134.8246,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,Information and communication,All sources,2022-11,147.8512,warn,annex3_vs_annex4
@@ -457,6 +465,7 @@ gss.cpi.annex,Consumer Price Index,North East,Information and communication,All 
 gss.cpi.annex,Consumer Price Index,North East,Information and communication,All sources,2026-08,321.2797,ok,
 gss.cpi.annex,Consumer Price Index,North East,Information and communication,All sources,2026-09,321.732,ok,
 gss.cpi.annex,Consumer Price Index,North East,Information and communication,All sources,2026-10,322.3294,ok,
+gss.cpi.annex,Consumer Price Index,North East,Information and communication,All sources,2026-11,323.1509,ok,
 gss.cpi.annex,Consumer Price Index,North East,Insurance and financial services,All sources,2022-09,100.1435,ok,
 gss.cpi.annex,Consumer Price Index,North East,Insurance and financial services,All sources,2022-10,100.1435,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,Insurance and financial services,All sources,2022-11,83.6161,warn,annex3_vs_annex4
@@ -507,6 +516,7 @@ gss.cpi.annex,Consumer Price Index,North East,Insurance and financial services,A
 gss.cpi.annex,Consumer Price Index,North East,Insurance and financial services,All sources,2026-08,94.7362,ok,
 gss.cpi.annex,Consumer Price Index,North East,Insurance and financial services,All sources,2026-09,94.7362,ok,
 gss.cpi.annex,Consumer Price Index,North East,Insurance and financial services,All sources,2026-10,94.7362,ok,
+gss.cpi.annex,Consumer Price Index,North East,Insurance and financial services,All sources,2026-11,94.7362,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Personal care, social protection and miscellaneous goods and services",All sources,2022-09,147.6747,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Personal care, social protection and miscellaneous goods and services",All sources,2022-10,153.4992,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,"Personal care, social protection and miscellaneous goods and services",All sources,2022-11,176.3126,warn,annex3_vs_annex4
@@ -557,6 +567,7 @@ gss.cpi.annex,Consumer Price Index,North East,"Personal care, social protection 
 gss.cpi.annex,Consumer Price Index,North East,"Personal care, social protection and miscellaneous goods and services",All sources,2026-08,272.0071,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Personal care, social protection and miscellaneous goods and services",All sources,2026-09,272.6637,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Personal care, social protection and miscellaneous goods and services",All sources,2026-10,272.8337,ok,
+gss.cpi.annex,Consumer Price Index,North East,"Personal care, social protection and miscellaneous goods and services",All sources,2026-11,273.9592,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Recreation, sport and culture",All sources,2022-09,114.9322,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Recreation, sport and culture",All sources,2022-10,116.066,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,"Recreation, sport and culture",All sources,2022-11,117.71,warn,annex3_vs_annex4
@@ -607,6 +618,7 @@ gss.cpi.annex,Consumer Price Index,North East,"Recreation, sport and culture",Al
 gss.cpi.annex,Consumer Price Index,North East,"Recreation, sport and culture",All sources,2026-08,148.9228,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Recreation, sport and culture",All sources,2026-09,148.9228,ok,
 gss.cpi.annex,Consumer Price Index,North East,"Recreation, sport and culture",All sources,2026-10,149.0847,ok,
+gss.cpi.annex,Consumer Price Index,North East,"Recreation, sport and culture",All sources,2026-11,149.0847,ok,
 gss.cpi.annex,Consumer Price Index,North East,Restaurants and accommodation services,All sources,2022-09,107.1315,ok,
 gss.cpi.annex,Consumer Price Index,North East,Restaurants and accommodation services,All sources,2022-10,107.1315,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,Restaurants and accommodation services,All sources,2022-11,113.2299,warn,annex3_vs_annex4
@@ -657,6 +669,7 @@ gss.cpi.annex,Consumer Price Index,North East,Restaurants and accommodation serv
 gss.cpi.annex,Consumer Price Index,North East,Restaurants and accommodation services,All sources,2026-08,209.597,ok,
 gss.cpi.annex,Consumer Price Index,North East,Restaurants and accommodation services,All sources,2026-09,203.2923,ok,
 gss.cpi.annex,Consumer Price Index,North East,Restaurants and accommodation services,All sources,2026-10,208.4589,ok,
+gss.cpi.annex,Consumer Price Index,North East,Restaurants and accommodation services,All sources,2026-11,215.71,ok,
 gss.cpi.annex,Consumer Price Index,North East,Transport,All sources,2022-09,135.0846,ok,
 gss.cpi.annex,Consumer Price Index,North East,Transport,All sources,2022-10,140.7795,warn,annex3_vs_annex4
 gss.cpi.annex,Consumer Price Index,North East,Transport,All sources,2022-11,149.5851,warn,annex3_vs_annex4
@@ -707,6 +720,7 @@ gss.cpi.annex,Consumer Price Index,North East,Transport,All sources,2026-07,208.
 gss.cpi.annex,Consumer Price Index,North East,Transport,All sources,2026-08,217.4891,ok,
 gss.cpi.annex,Consumer Price Index,North East,Transport,All sources,2026-09,212.2538,ok,
 gss.cpi.annex,Consumer Price Index,North East,Transport,All sources,2026-10,218.4101,ok,
+gss.cpi.annex,Consumer Price Index,North East,Transport,All sources,2026-11,227.6674,ok,
 gss.cpi.annex,Month-on-month inflation (%),North East,All products,All sources,2022-01,0.6737,ok,
 gss.cpi.annex,Month-on-month inflation (%),North East,All products,All sources,2022-02,1.2038,ok,
 gss.cpi.annex,Month-on-month inflation (%),North East,All products,All sources,2022-03,2.2151,ok,
@@ -765,6 +779,7 @@ gss.cpi.annex,Month-on-month inflation (%),North East,All products,All sources,2
 gss.cpi.annex,Month-on-month inflation (%),North East,All products,All sources,2026-08,-3.5116,ok,
 gss.cpi.annex,Month-on-month inflation (%),North East,All products,All sources,2026-09,4.1669,ok,
 gss.cpi.annex,Month-on-month inflation (%),North East,All products,All sources,2026-10,0.3224,ok,
+gss.cpi.annex,Month-on-month inflation (%),North East,All products,All sources,2026-11,0.6614,ok,
 gss.cpi.annex,Year-on-year inflation (%),North East,All products,All sources,2022-01,19.7339,ok,
 gss.cpi.annex,Year-on-year inflation (%),North East,All products,All sources,2022-02,16.4276,ok,
 gss.cpi.annex,Year-on-year inflation (%),North East,All products,All sources,2022-03,18.5588,ok,
@@ -823,3 +838,4 @@ gss.cpi.annex,Year-on-year inflation (%),North East,All products,All sources,202
 gss.cpi.annex,Year-on-year inflation (%),North East,All products,All sources,2026-08,8.5058,ok,
 gss.cpi.annex,Year-on-year inflation (%),North East,All products,All sources,2026-09,2.7535,ok,
 gss.cpi.annex,Year-on-year inflation (%),North East,All products,All sources,2026-10,3.9418,ok,
+gss.cpi.annex,Year-on-year inflation (%),North East,All products,All sources,2026-11,6.186,ok,

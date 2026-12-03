@@ -33,13 +33,13 @@ gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcoti
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-04,283.228,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-05,286.1569,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-06,281.2765,ok,
-gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-07,288.372,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-08,288.3786,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-09,289.3678,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-10,292.9204,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-11,293.2318,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2025-12,293.8073,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-01,295.9481,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-02,298.252,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-03,300.7828,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-04,300.8145,ok,
@@ -49,6 +49,7 @@ gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcoti
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-08,302.3138,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-09,303.836,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-10,303.4968,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Alcoholic beverages, tobacco and narcotics",All sources,2026-11,303.499,ok,
 gss.cpi.annex,Consumer Price Index,Oti,All products,All sources,2022-01,107.3421,ok,
 gss.cpi.annex,Consumer Price Index,Oti,All products,All sources,2022-02,109.4256,ok,
 gss.cpi.annex,Consumer Price Index,Oti,All products,All sources,2022-03,114.9497,ok,
@@ -107,6 +108,7 @@ gss.cpi.annex,Consumer Price Index,Oti,All products,All sources,2026-07,238.6172
 gss.cpi.annex,Consumer Price Index,Oti,All products,All sources,2026-08,236.2582,ok,
 gss.cpi.annex,Consumer Price Index,Oti,All products,All sources,2026-09,237.9785,ok,
 gss.cpi.annex,Consumer Price Index,Oti,All products,All sources,2026-10,239.1697,ok,
+gss.cpi.annex,Consumer Price Index,Oti,All products,All sources,2026-11,240.9793,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2022-09,120.8414,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2022-10,120.9373,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2022-11,135.9123,ok,
@@ -141,13 +143,13 @@ gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-03
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-04,202.823,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-05,205.1847,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-06,205.1276,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-07,205.948,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-08,206.8384,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-09,207.3401,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-10,207.3401,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-11,208.668,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2025-12,209.0527,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-01,210.1704,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-02,212.841,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-03,212.841,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-04,212.841,ok,
@@ -157,6 +159,7 @@ gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-07
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-08,214.7456,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-09,214.4922,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-10,214.4922,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Clothing and footwear,All sources,2026-11,215.3193,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2022-09,110.6336,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2022-10,114.1557,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2022-11,114.1557,ok,
@@ -191,13 +194,13 @@ gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-03,12
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-04,121.8057,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-05,123.1519,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-06,123.1519,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-07,124.5934,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-08,124.5934,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-09,124.5934,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-10,124.5934,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-11,124.5934,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2025-12,124.5934,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-01,124.5934,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-02,134.2921,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-03,134.2921,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-04,134.2921,ok,
@@ -207,6 +210,7 @@ gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-07,13
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-08,134.2921,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-09,134.2921,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-10,135.7915,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Education services,All sources,2026-11,135.7915,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2022-09,144.2818,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2022-10,148.0604,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2022-11,162.3862,ok,
@@ -241,13 +245,13 @@ gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sour
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-04,275.691,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-05,273.6974,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-06,271.9441,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-07,231.6411,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-08,231.5327,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-10,230.5398,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-11,230.1743,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-12,231.7303,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-07,270.7642,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-08,265.2824,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-09,262.1062,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-10,256.1839,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-11,258.1645,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2025-12,262.0496,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-01,264.7252,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-02,261.7493,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-03,260.5657,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-04,259.9099,ok,
@@ -257,6 +261,7 @@ gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sour
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-08,254.4468,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-09,259.3177,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-10,260.8613,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Food and non-alcoholic beverages,All sources,2026-11,263.5219,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2022-09,149.3036,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2022-10,150.7957,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2022-11,167.9257,ok,
@@ -291,13 +296,13 @@ gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and rou
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-04,225.0476,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-05,226.2949,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-06,224.1671,ok,
-gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-07,225.7064,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-08,225.8746,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-09,226.4122,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-10,226.5794,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-11,226.8092,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2025-12,227.1907,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-01,228.2678,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-02,230.9383,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-03,230.9304,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-04,231.1797,ok,
@@ -307,6 +312,7 @@ gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and rou
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-08,232.4787,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-09,232.7308,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-10,231.6585,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Furnishings, household equipment and routine household maintenance",All sources,2026-11,232.0071,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2022-09,118.7721,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2022-10,128.0862,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2022-11,144.3559,ok,
@@ -341,13 +347,13 @@ gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-03,206.5057,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-04,206.5459,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-05,208.1751,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-06,205.6466,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-07,206.6684,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-08,206.6684,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-09,206.6684,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-10,206.6684,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-11,206.6684,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2025-12,206.9211,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-01,206.9211,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-02,211.9304,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-03,210.8068,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-04,210.8068,ok,
@@ -357,6 +363,7 @@ gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-07,211.0657,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-08,211.0811,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-09,211.1108,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-10,211.1252,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Health,All sources,2026-11,212.3198,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2022-09,135.9974,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2022-10,134.4996,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2022-11,151.9174,ok,
@@ -391,13 +398,13 @@ gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and oth
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-04,217.5298,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-05,220.611,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-06,219.092,ok,
-gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-07,214.1089,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-08,213.9811,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-09,213.8145,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-10,216.2309,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-11,212.3092,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2025-12,214.2649,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-01,215.21,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-02,214.2499,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-03,214.7563,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-04,217.0172,ok,
@@ -407,6 +414,7 @@ gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and oth
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-08,230.3603,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-09,231.0634,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-10,230.8672,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Housing, water, electricity, gas and other fuels",All sources,2026-11,233.8988,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2022-09,106.0365,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2022-10,106.4804,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2022-11,112.0367,ok,
@@ -441,13 +449,13 @@ gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-04,140.9227,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-05,141.0175,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-06,141.4467,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-07,141.1185,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-08,141.1185,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-09,141.1185,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-10,141.1185,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-11,141.1185,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2025-12,141.1185,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-01,141.1185,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-02,142.1639,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-03,142.1639,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-04,142.1639,ok,
@@ -457,6 +465,7 @@ gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-08,142.1639,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-09,142.1639,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-10,142.868,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Information and communication,All sources,2026-11,142.868,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2022-09,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2022-10,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2022-11,132.1583,ok,
@@ -491,13 +500,13 @@ gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sour
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-04,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-05,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-06,132.1583,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-07,132.1583,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-08,132.1583,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-09,132.1583,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-10,132.1583,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-11,132.1583,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2025-12,132.1583,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-01,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-02,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-03,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-04,132.1583,ok,
@@ -507,6 +516,7 @@ gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sour
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-08,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-09,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-10,132.1583,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Insurance and financial services,All sources,2026-11,132.1583,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2022-09,145.3248,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2022-10,145.6407,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2022-11,161.3741,ok,
@@ -541,13 +551,13 @@ gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and mis
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-04,245.5932,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-05,247.1526,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-06,243.771,ok,
-gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-07,246.9922,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-08,247.2636,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-09,248.3626,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-10,248.4372,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-11,248.5988,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2025-12,248.0404,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-01,248.0497,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-02,247.234,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-03,246.7489,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-04,246.7489,ok,
@@ -557,6 +567,7 @@ gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and mis
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-08,248.252,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-09,248.435,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-10,247.1683,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Personal care, social protection and miscellaneous goods and services",All sources,2026-11,248.7848,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2022-09,134.6292,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2022-10,134.6401,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2022-11,149.8693,ok,
@@ -591,13 +602,13 @@ gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sourc
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-04,218.4482,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-05,218.6235,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-06,218.6235,ok,
-gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-07,218.6235,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-08,218.4976,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-09,218.4976,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-10,218.4976,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-11,218.4976,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2025-12,218.5371,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-01,218.5371,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-02,224.9856,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-03,224.9856,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-04,224.9856,ok,
@@ -607,6 +618,7 @@ gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sourc
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-08,225.0483,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-09,225.1676,ok,
 gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-10,225.9413,ok,
+gss.cpi.annex,Consumer Price Index,Oti,"Recreation, sport and culture",All sources,2026-11,225.9606,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2022-09,121.7592,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2022-10,122.8792,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2022-11,130.7359,ok,
@@ -641,13 +653,13 @@ gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,Al
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-04,158.2527,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-05,160.8544,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-06,160.8544,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-07,160.8544,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-08,163.4615,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-09,163.4615,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-10,163.4615,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-11,163.4615,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2025-12,178.0516,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-01,178.0516,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-02,180.6488,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-03,180.6488,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-04,180.6488,ok,
@@ -657,6 +669,7 @@ gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,Al
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-08,180.6488,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-09,180.6488,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-10,183.8109,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Restaurants and accommodation services,All sources,2026-11,183.8109,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2022-09,165.6075,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2022-10,164.7603,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2022-11,192.1254,ok,
@@ -691,13 +704,13 @@ gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-03,260.3358,ok
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-04,258.0839,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-05,254.1892,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-06,238.3353,ok,
-gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-07,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-08,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-09,,held,same_month_copy
-gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-10,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-11,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-12,,held,aggregation
-gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-01,,held,same_month_copy
+gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-07,240.4164,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-08,242.3893,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-09,243.3747,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-10,247.464,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-11,247.464,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2025-12,244.1615,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-01,242.6968,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-02,236.7197,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-03,238.869,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-04,244.3887,ok,
@@ -707,6 +720,7 @@ gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-07,268.7852,ok
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-08,272.6405,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-09,267.8866,ok,
 gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-10,271.0898,ok,
+gss.cpi.annex,Consumer Price Index,Oti,Transport,All sources,2026-11,274.9019,ok,
 gss.cpi.annex,Month-on-month inflation (%),Oti,All products,All sources,2022-01,1.7933,ok,
 gss.cpi.annex,Month-on-month inflation (%),Oti,All products,All sources,2022-02,1.9409,ok,
 gss.cpi.annex,Month-on-month inflation (%),Oti,All products,All sources,2022-03,5.0482,ok,
@@ -765,6 +779,7 @@ gss.cpi.annex,Month-on-month inflation (%),Oti,All products,All sources,2026-07,
 gss.cpi.annex,Month-on-month inflation (%),Oti,All products,All sources,2026-08,-0.9886,ok,
 gss.cpi.annex,Month-on-month inflation (%),Oti,All products,All sources,2026-09,0.7281,ok,
 gss.cpi.annex,Month-on-month inflation (%),Oti,All products,All sources,2026-10,0.5006,ok,
+gss.cpi.annex,Month-on-month inflation (%),Oti,All products,All sources,2026-11,0.7566,ok,
 gss.cpi.annex,Year-on-year inflation (%),Oti,All products,All sources,2022-01,13.7242,ok,
 gss.cpi.annex,Year-on-year inflation (%),Oti,All products,All sources,2022-02,15.8824,ok,
 gss.cpi.annex,Year-on-year inflation (%),Oti,All products,All sources,2022-03,20.9692,ok,
@@ -823,3 +838,4 @@ gss.cpi.annex,Year-on-year inflation (%),Oti,All products,All sources,2026-07,1.
 gss.cpi.annex,Year-on-year inflation (%),Oti,All products,All sources,2026-08,1.5272,ok,
 gss.cpi.annex,Year-on-year inflation (%),Oti,All products,All sources,2026-09,2.7527,ok,
 gss.cpi.annex,Year-on-year inflation (%),Oti,All products,All sources,2026-10,4.0054,ok,
+gss.cpi.annex,Year-on-year inflation (%),Oti,All products,All sources,2026-11,4.4743,ok,

@@ -1,0 +1,294 @@
+{
+ "what": "Ghana headline CPI inflation, year-on-year %, national",
+ "made_at": "2026-12-03T06:11:07+00:00",
+ "data_through": "2026-11",
+ "target": "2027-03",
+ "model": "with_cedi",
+ "model_label": "Pace reverts, plus the cedi",
+ "method_version": "2",
+ "volatility_now": 0.362,
+ "rule": "fixed in advance: the average of 'pace reverts' and the same pace plus the cedi's moves over the past year; the cedi is assumed not to move after the last month of data",
+ "points": [
+  {
+   "period": "2026-12",
+   "horizon": 1,
+   "yoy": 4.941,
+   "index": 274.647,
+   "lo80": 4.276,
+   "hi80": 5.443,
+   "lo95": 3.963,
+   "hi95": 6.175
+  },
+  {
+   "period": "2027-01",
+   "horizon": 2,
+   "yoy": 5.114,
+   "index": 275.767,
+   "lo80": 3.985,
+   "hi80": 5.923,
+   "lo95": 3.484,
+   "hi95": 7.888
+  },
+  {
+   "period": "2027-02",
+   "horizon": 3,
+   "yoy": 4.767,
+   "index": 277.048,
+   "lo80": 3.362,
+   "hi80": 5.965,
+   "lo95": 2.756,
+   "hi95": 8.364
+  },
+  {
+   "period": "2027-03",
+   "horizon": 4,
+   "yoy": 4.772,
+   "index": 277.429,
+   "lo80": 3.017,
+   "hi80": 6.185,
+   "lo95": 1.963,
+   "hi95": 9.253
+  }
+ ],
+ "all_models": {
+  "no_change": [
+   5.39,
+   5.39,
+   5.39,
+   5.39
+  ],
+  "seasonal": [
+   4.737,
+   4.678,
+   4.068,
+   3.754
+  ],
+  "reverting": [
+   4.776,
+   4.794,
+   4.295,
+   4.129
+  ],
+  "ensemble": [
+   4.967,
+   4.954,
+   4.584,
+   4.424
+  ],
+  "with_cedi": [
+   4.941,
+   5.114,
+   4.767,
+   4.772
+  ]
+ },
+ "last_actual": {
+  "period": "2026-11",
+  "yoy": 5.39,
+  "index": 273.33
+ },
+ "backtest": {
+  "no_change": {
+   "1": {
+    "n": 202,
+    "mae": 0.893,
+    "rmse": 1.6,
+    "rmse_since_2023": 2.337,
+    "bias": -0.047
+   },
+   "2": {
+    "n": 201,
+    "mae": 1.617,
+    "rmse": 2.836,
+    "rmse_since_2023": 4.139,
+    "bias": -0.09
+   },
+   "3": {
+    "n": 200,
+    "mae": 2.273,
+    "rmse": 3.905,
+    "rmse_since_2023": 5.493,
+    "bias": -0.132
+   },
+   "4": {
+    "n": 199,
+    "mae": 2.849,
+    "rmse": 4.853,
+    "rmse_since_2023": 6.62,
+    "bias": -0.167
+   }
+  },
+  "seasonal": {
+   "1": {
+    "n": 202,
+    "mae": 0.789,
+    "rmse": 1.281,
+    "rmse_since_2023": 1.671,
+    "bias": -0.037
+   },
+   "2": {
+    "n": 201,
+    "mae": 1.405,
+    "rmse": 2.164,
+    "rmse_since_2023": 2.842,
+    "bias": -0.07
+   },
+   "3": {
+    "n": 200,
+    "mae": 1.933,
+    "rmse": 2.91,
+    "rmse_since_2023": 3.506,
+    "bias": -0.102
+   },
+   "4": {
+    "n": 199,
+    "mae": 2.45,
+    "rmse": 3.584,
+    "rmse_since_2023": 4.073,
+    "bias": -0.145
+   }
+  },
+  "reverting": {
+   "1": {
+    "n": 202,
+    "mae": 0.783,
+    "rmse": 1.277,
+    "rmse_since_2023": 1.662,
+    "bias": -0.04
+   },
+   "2": {
+    "n": 201,
+    "mae": 1.389,
+    "rmse": 2.15,
+    "rmse_since_2023": 2.817,
+    "bias": -0.08
+   },
+   "3": {
+    "n": 200,
+    "mae": 1.907,
+    "rmse": 2.878,
+    "rmse_since_2023": 3.475,
+    "bias": -0.121
+   },
+   "4": {
+    "n": 199,
+    "mae": 2.411,
+    "rmse": 3.527,
+    "rmse_since_2023": 4.047,
+    "bias": -0.176
+   }
+  },
+  "ensemble": {
+   "1": {
+    "n": 202,
+    "mae": 0.717,
+    "rmse": 1.257,
+    "rmse_since_2023": 1.742,
+    "bias": -0.041
+   },
+   "2": {
+    "n": 201,
+    "mae": 1.258,
+    "rmse": 2.169,
+    "rmse_since_2023": 3.056,
+    "bias": -0.08
+   },
+   "3": {
+    "n": 200,
+    "mae": 1.765,
+    "rmse": 2.946,
+    "rmse_since_2023": 3.89,
+    "bias": -0.119
+   },
+   "4": {
+    "n": 199,
+    "mae": 2.243,
+    "rmse": 3.644,
+    "rmse_since_2023": 4.597,
+    "bias": -0.162
+   }
+  },
+  "with_cedi": {
+   "1": {
+    "n": 202,
+    "mae": 0.766,
+    "rmse": 1.214,
+    "rmse_since_2023": 1.548,
+    "bias": -0.032
+   },
+   "2": {
+    "n": 201,
+    "mae": 1.328,
+    "rmse": 2.028,
+    "rmse_since_2023": 2.479,
+    "bias": -0.043
+   },
+   "3": {
+    "n": 200,
+    "mae": 1.809,
+    "rmse": 2.701,
+    "rmse_since_2023": 3.008,
+    "bias": 0.01
+   },
+   "4": {
+    "n": 199,
+    "mae": 2.309,
+    "rmse": 3.346,
+    "rmse_since_2023": 3.422,
+    "bias": 0.06
+   }
+  }
+ },
+ "calibration_since_2021": {
+  "1": {
+   "n": 70,
+   "in80": 0.686,
+   "in95": 0.9
+  },
+  "2": {
+   "n": 69,
+   "in80": 0.681,
+   "in95": 0.826
+  },
+  "3": {
+   "n": 68,
+   "in80": 0.721,
+   "in95": 0.794
+  },
+  "4": {
+   "n": 67,
+   "in80": 0.657,
+   "in95": 0.821
+  }
+ },
+ "code_sha256": "5821949558a54cab5dffda1d418545c46acd32aff11dda0da082117046a5ad81",
+ "input_sha256": "eeb8ff8da405af970a6d58439819cbb46a0bbc6568d49b6c1200841008365f77",
+ "cedi": {
+  "source": "Bank of Ghana interbank mid-rate, US dollar, monthly average",
+  "through": "2026-11",
+  "window_months": 180,
+  "blocks_months_back": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    6,
+    11
+   ]
+  ]
+ },
+ "switch_rule": "Fixed on 12 October 2026, before any month had been scored for both: the headline stays with the forecast picked by the original rule (v1) until both have been scored, from the same data, on at least 6 months one month ahead. From then on the headline is whichever has the lower mean absolute error over every month and horizon both have been scored on, checked again at each release."
+}

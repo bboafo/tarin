@@ -1,6 +1,10 @@
 {
  "items": [
   {
+   "date": "2026-12-08",
+   "text": "Search trends updated: Google search trends to 2026-12-06"
+  },
+  {
    "date": "2026-12-03",
    "text": "GSS's November 2026 CPI, checked and published"
   },
@@ -43,10 +47,6 @@
   {
    "date": "2026-10-15",
    "text": "CPI checks re-run with changed rules"
-  },
-  {
-   "date": "2026-10-12",
-   "text": "New page: trade and industry, from exports and gold to monthly growth"
   }
  ]
 }

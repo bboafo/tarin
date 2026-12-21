@@ -1,6 +1,10 @@
 {
  "items": [
   {
+   "date": "2026-12-21",
+   "text": "CPI checks re-run with changed rules"
+  },
+  {
    "date": "2026-12-08",
    "text": "Search trends updated: Google search trends to 2026-12-06"
   },
@@ -43,10 +47,6 @@
   {
    "date": "2026-10-22",
    "text": "New page: every published poll on the president's performance"
-  },
-  {
-   "date": "2026-10-15",
-   "text": "CPI checks re-run with changed rules"
   }
  ]
 }
